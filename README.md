@@ -59,6 +59,7 @@ The official [list of supported hooks](https://pre-commit.com/hooks.html) was pr
 
 - https://github.com/adamchainz/blacken-docs - Formats Python code blocks within documentation
 - https://github.com/amperser/proselint - Linter
+- https://github.com/Sophon-LLC/sophon-mcp - Offline zero-dependency PDF redaction and metadata audit hook (`sophon-pdf-redaction-audit`) that flags unstripped black-box overlay text, residual `/Info` or XMP metadata, and incremental `%%EOF` revisions
 
 ### Images
 
