@@ -126,6 +126,11 @@ The official [list of supported hooks](https://pre-commit.com/hooks.html) was pr
 
   - spdxify - Checks `pyproject.toml` / `setup.cfg` license metadata for PEP 639 problems (deprecated license tables and `License ::` classifiers, non-SPDX license strings, too-old build backends)
 
+- https://github.com/EyalSec/pre-commit-es-python - Run the pytest suite under es-python, which reports outside input that reaches a SQL query, shell command, file path or deserializer
+
+  - es-python-pytest - Runs `es-python -m pytest` before a push
+  - es-python-gate - Same run, and stops the push on a finding of high severity or above
+
 ### Typescript & Javascript
 
 - https://github.com/bneijt/deno-pre-commit - Deno hooks for formatting, linting, and testing
