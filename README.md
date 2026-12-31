@@ -98,6 +98,10 @@ The official [list of supported hooks](https://pre-commit.com/hooks.html) was pr
 
 ### Python
 
+- https://github.com/thoughtpunch/kill-claude - Scans repos for Claude/Anthropic configs, `sk-ant-*` keys, env vars, SDKs, and provider routes
+
+  - kill-claude-scan - Working-tree policy scan for Claude/Anthropic files, API keys, SDKs, and routes
+
 - https://github.com/ege-arhan/diffshield - Zero-overhead semantic diff firewall against silent LLM agent deletions
 
   - diffshield - Semantic AST diff analyzer catching dropped functions, error handlers, and assertions
